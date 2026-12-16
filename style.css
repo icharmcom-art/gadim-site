@@ -146,20 +146,6 @@ h1, h2, h3, p { margin: 0; font-weight: inherit; }
 .join p { font-family: var(--ff-sub); font-weight: 700; color: var(--navy); font-size: calc(15.5 * var(--u)); letter-spacing: .16em; margin-top: calc(6 * var(--u)); white-space: nowrap; }
 .join .btn { width: calc(153 * var(--u)); height: calc(38 * var(--u)); font-size: calc(14 * var(--u)); }
 
-/* ---------- 編輯模式工具列 ---------- */
-.edit-bar {
-  position: fixed; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 100;
-  display: flex; gap: 8px; padding: 6px; border-radius: 999px; background: rgba(31,37,88,.92); box-shadow: 0 6px 20px rgba(0,0,0,.2);
-}
-.edit-bar button { border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; font-family: var(--ff-sub); font-weight: 700; font-size: 13px; background: #fff; color: var(--navy); }
-.edit-bar button[hidden] { display: none; }
-.edit-bar button.on { background: #f3c94c; }
-body.editing [data-editable] { outline: 1px dashed rgba(94,83,152,.5); outline-offset: 2px; }
-body.editing [data-editable]:hover { outline-color: var(--purple); background: rgba(233,230,244,.5); }
-body.editing [data-editable]:focus { outline: 2px solid var(--purple); background: rgba(255,255,255,.85); }
-.toast { position: fixed; left: 50%; bottom: 80px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 8px 18px; border-radius: 8px; font-size: 14px; z-index: 101; opacity: 0; transition: .3s; pointer-events: none; }
-.toast.show { opacity: 1; }
-
 /* =========================================================
    手機版（760px 以下）：同樣使用原圖，改為上下排列
    ========================================================= */
